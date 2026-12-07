@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="google-site-verification" content="rob2inyHLvwr8I16GMghpCSKbZPnbt1FRD9p_XhiVLo">
+  <title>Prof. Memmo – Games&amp;Co. | Imparare Giocando</title>
+  <meta name="description" content="Ecosistema didattico Prof. Memmo - Games&Co.: giochi educativi interattivi e simulazioni per trasformare ogni lezione in un'esperienza attiva, cooperativa e inclusiva.">
+  <meta name="theme-color" content="#2563eb">
+  <link rel="canonical" href="https://prof-memmo.github.io/">
+
+  <!-- Favicon & Touch Icons (stabili, alta risoluzione per Google Search e Safari) -->
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="192x192" href="favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:site_name" content="Prof. Memmo">
+  <meta property="og:title" content="Prof. Memmo – Games&amp;Co. | Imparare Giocando">
+  <meta property="og:description" content="Giochi didattici e di simulazione per trasformare la classe in un'esperienza attiva, coinvolgente e cooperativa.">
+  <meta property="og:url" content="https://prof-memmo.github.io/">
+  <meta property="og:image" content="https://prof-memmo.github.io/favicon.png">
+
+  <!-- Dati strutturati WebSite per il Nome del Sito su Google Search -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Prof. Memmo",
+    "alternateName": ["Prof. Memmo - Games&Co.", "Prof. Memmo Games"],
+    "url": "https://prof-memmo.github.io/"
+  }
+  </script>
+
+  <!-- Tipografia coerente con il Portale Games&Co. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --color-primary: #2563eb;
+      --color-primary-dark: #1d4ed8;
+      --color-text-dark: #0f172a;
+      --color-text-base: #334155;
+      --color-text-muted: #475569;
+      --color-bg: #f8fafc;
+      --color-card: #ffffff;
+      --color-border: #e2e8f0;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html,
+    body {
+      min-height: 100%;
+      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      color: var(--color-text-base);
+      background: radial-gradient(circle at 15% 15%, #eff6ff 0%, #f8fafc 45%, #f1f5f9 100%);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100dvh;
+      padding: 24px 16px;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 540px;
+      background: var(--color-card);
+      border: 1px solid var(--color-border);
+      border-radius: 24px;
+      padding: 40px 32px 32px;
+      text-align: center;
+      box-shadow: 0 18px 45px rgba(15, 23, 42, 0.08);
+    }
+
+    .logo-wrap {
+      width: 148px;
+      height: 148px;
+      margin: 0 auto 20px;
+      border-radius: 50%;
+      background: #ffffff;
+      border: 2px solid #e2e8f0;
+      box-shadow: 0 8px 24px rgba(37, 99, 235, 0.12);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      padding: 6px;
+    }
+
+    .logo-wrap img {
+      width: 100%;
+      height: 100%;
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: #eff6ff;
+      color: #1d4ed8;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-family: 'Outfit', 'Inter', system-ui, sans-serif;
+      font-size: 2.15rem;
+      font-weight: 800;
+      color: var(--color-text-dark);
+      line-height: 1.15;
+      margin-bottom: 6px;
+    }
+
+    .subtitle {
+      font-family: 'Outfit', 'Inter', system-ui, sans-serif;
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--color-primary);
+      margin-bottom: 16px;
+    }
+
+    .description {
+      font-size: 0.98rem;
+      line-height: 1.6;
+      color: var(--color-text-base);
+      margin: 0 auto 28px;
+      max-width: 440px;
+    }
+
+    .actions {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 50px;
+      padding: 13px 22px;
+      border-radius: 999px;
+      font-size: 1rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease;
+    }
+
+    .btn:focus-visible {
+      outline: 3px solid #93c5fd;
+      outline-offset: 2px;
+    }
+
+    .btn-primary {
+      background: var(--color-primary);
+      color: #ffffff;
+      box-shadow: 0 8px 20px rgba(37, 99, 235, 0.25);
+    }
+
+    .btn-primary:hover {
+      background: var(--color-primary-dark);
+      transform: translateY(-1px);
+      box-shadow: 0 10px 24px rgba(37, 99, 235, 0.32);
+    }
+
+    .quick-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px 18px;
+      padding-top: 20px;
+      border-top: 1px solid var(--color-border);
+      font-size: 0.88rem;
+    }
+
+    .quick-links a {
+      color: var(--color-text-muted);
+      text-decoration: none;
+      font-weight: 600;
+      padding: 4px 2px;
+    }
+
+    .quick-links a:hover {
+      color: var(--color-primary);
+      text-decoration: underline;
+    }
+
+    footer {
+      margin-top: 18px;
+      font-size: 0.82rem;
+      color: var(--color-text-muted);
+      text-align: center;
+    }
+
+    @media (max-width: 480px) {
+      .card {
+        padding: 32px 20px 24px;
+        border-radius: 20px;
+      }
+
+      h1 {
+        font-size: 1.85rem;
+      }
+
+      .logo-wrap {
+        width: 128px;
+        height: 128px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="logo-wrap">
+      <img src="logo.png" alt="Logo Prof. Memmo" width="148" height="148">
+    </div>
+
+    <span class="badge">Ecosistema Didattico Interattivo</span>
+    <h1>Prof. Memmo</h1>
+    <p class="subtitle">Games&amp;Co. · Imparare Giocando</p>
+
+    <p class="description">
+      Giochi didattici e di simulazione per trasformare ogni lezione in un'esperienza attiva, cooperativa e inclusiva per tutta la classe.
+    </p>
+
+    <div class="actions">
+      <a class="btn btn-primary" href="https://prof-memmo.github.io/games/">
+        Entra nel Portale Giochi &rarr;
+      </a>
+    </div>
+
+    <nav class="quick-links" aria-label="Collegamenti rapidi">
+      <a href="https://prof-memmo.github.io/games/giochi.html">Catalogo Giochi</a>
+      <a href="https://prof-memmo.github.io/games/metodo-filosofia.html">Metodo e Filosofia</a>
+      <a href="https://prof-memmo.github.io/games/contatti.html">Contatti</a>
+    </nav>
+  </main>
+
+  <footer>
+    &copy; 2026 Prof. Memmo &ndash; Games&amp;Co.
+  </footer>
+</body>
+</html>

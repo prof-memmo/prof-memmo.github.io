@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /preview/
+Disallow: /games/preview/
+Disallow: /*/preview/
+
+Sitemap: https://prof-memmo.github.io/games/sitemap.xml
